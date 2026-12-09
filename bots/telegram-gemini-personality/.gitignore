@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+*.temp
+*.log
+bot_memory.sqlite3
+bot_memory.sqlite3-shm
+bot_memory.sqlite3-wal

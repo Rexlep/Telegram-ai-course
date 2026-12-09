@@ -1,0 +1,8 @@
+.env
+bot_database.db
+bot_database.db-shm
+bot_database.db-wal
+__pycache__/
+*.py[cod]
+.venv/
+venv/
